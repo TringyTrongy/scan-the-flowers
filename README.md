@@ -37,4 +37,4 @@ Plain HTML, CSS and JavaScript, with no build step. `npm start` serves it and `n
 
 Read: [QR code](https://en.wikipedia.org/wiki/QR_code) and [Onam](https://en.wikipedia.org/wiki/Onam) on Wikipedia.
 
-Built with Claude Code. Fonts: Ranga and Mukta Vaani, both under the Open Font License. jsQR is by Cosmo Wolfe, under Apache 2.0. Code: MIT.
+Built with Claude Code. Fonts: Ranga and Mukta Vaani, both under the Open Font License. jsQR is under Apache 2.0. Code: MIT.
